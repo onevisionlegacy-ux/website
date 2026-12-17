@@ -386,6 +386,7 @@
             margin-top: 10px;
             overflow: hidden;
             position: relative;
+            width: 100%; ?/*ini yang baru tukar 17/12*/
         }
 
         .testimonials-track {
@@ -393,6 +394,10 @@
             width: max-content;
             gap: 20px;
             animation: testimonialScroll 25s linear infinite;
+        }
+        /*ini juga yang baru*/
+        .testimonials-track:hover {
+            animation-play-state: paused;
         }
 
         .testimonial {
@@ -925,6 +930,11 @@ updateSlider();
         document.addEventListener('touchend', endDrag);
 
         updateCardPositions();
+        /*ini juga yang baru 17/12*/
+        const testimonialTrack = document.querySelector('.testimonials-track');
+        if (testimonialTrack) {
+            testimonialTrack.innerHTML += testimonialTrack.innerHTML;
+        }
     </script>
 </body>
 </html>
